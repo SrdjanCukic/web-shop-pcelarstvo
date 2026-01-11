@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+	html {
+		scrollbar-gutter: stable;
+		overflow-y: scroll;
+	}
+}
+
+@layer utilities {
+	.backdrop-blur-sm {
+		backdrop-filter: blur(4px);
+	}
+}
